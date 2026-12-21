@@ -1,0 +1,27 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserdata
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+xcuserdata/
+
+# Secrets
+Config/Secrets.xcconfig
+**/Secrets.xcconfig
+.env
+*.pem
+
+# Swift / SPM
+.swiftpm/
+Packages/FlickrKit/.build/
+Packages/FlickrKit/Package.resolved
+
+# macOS
+.DS_Store
+
+# Archives
+*.ipa
+*.dSYM.zip
+*.dSYM

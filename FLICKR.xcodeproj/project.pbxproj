@@ -1,0 +1,863 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1216D206812430A4CF79218A /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 852E5F1FE80B2F51ACD7F4A0 /* SettingsView.swift */; };
+		1E825E31FFEFE7EF2B81E714 /* TVAuthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 758620C277704571F90128F0 /* TVAuthView.swift */; };
+		23756734BE4EEAC87F2F3234 /* GameController.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CBBA00E05E9E996FACADA6E1 /* GameController.framework */; };
+		253446DFDEBE294FE47BDF01 /* FLICKRApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6158D73599ECCACC174401C4 /* FLICKRApp.swift */; };
+		28F7B301E3806A842F2B8397 /* FlickrKit in Frameworks */ = {isa = PBXBuildFile; productRef = 8E63F13C2005194FEF965B92 /* FlickrKit */; };
+		32272E5B8C824CC001D78864 /* QRCodeImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35F6D34615F458090DA59721 /* QRCodeImage.swift */; };
+		329C04BEDEC476D3416A5BBB /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF6806F5F660A72FD4545610 /* ContentView.swift */; };
+		47AC7E739574F0FB259CC422 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B88921EF7C614FBDEDA9EDF /* ContentView.swift */; };
+		4DFED0FF1112BAFBF9FF435F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E46A6AE8FD7767FF97AEE3AF /* Assets.xcassets */; };
+		53CAFF4E6A986F49CE04AAC7 /* TVSlideshowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B7349E1E89EA6D38A45C1CB /* TVSlideshowView.swift */; };
+		56A87E8DF008D7613144F184 /* TVGameControllerMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2E65FF181686B92F13CD0A1 /* TVGameControllerMonitor.swift */; };
+		637239FF5E21BDF1F4715611 /* WindowChrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9B99C21D5B6F0A8FB4C88F6 /* WindowChrome.swift */; };
+		6D1985EB6DE79A4FFE689C64 /* MacOAuthPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 729ED1F32338713BB9C44170 /* MacOAuthPresenter.swift */; };
+		6F489690AE47223768383327 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 544FD0AB2D0C59288B86A58E /* ContentView.swift */; };
+		76561BFD5B8CC9D34E1D960C /* SlideshowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0129B26A72092FD4180DAD7 /* SlideshowView.swift */; };
+		7BEB165C150DEC44C198B30F /* MacOAuthPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9613149B5EC04FBDFE77E4A8 /* MacOAuthPresenter.swift */; };
+		7E0897C409F891655921A7A9 /* TVAlbumManagerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74F002E00A0EA2CD3B7A8BEB /* TVAlbumManagerView.swift */; };
+		80195B51387682AD50E80EB8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 74B1FA68C98EAD3DA03D7918 /* Assets.xcassets */; };
+		841C801B564EBFC39E580DF6 /* FLICKRDuplicatesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 278E6857362C136C2669D36C /* FLICKRDuplicatesApp.swift */; };
+		89D45DFEFC2C1C9EEBB42083 /* FlickrKit in Frameworks */ = {isa = PBXBuildFile; productRef = 04944E75718F2CDE30513748 /* FlickrKit */; };
+		A2348005B4A4159B3FF57746 /* WindowFrontmost.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5A3F29F147C702BE03C60EF /* WindowFrontmost.swift */; };
+		ABD2F891CF4C7454962EED66 /* TVRemotePad.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB2855D6BC419AAF9F87DEBE /* TVRemotePad.swift */; };
+		B0B8A6F8758052F52C9132BE /* TVRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6154AF112C0AA45B8263A357 /* TVRootView.swift */; };
+		B598F7BA3C3BA0748F75255A /* DuplicatesEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C2DEBD56BA75AF30E4F250B /* DuplicatesEngine.swift */; };
+		C1152208B4CFEFD1C10B05D1 /* UploadTidyEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A24F95475922F029210E01D /* UploadTidyEngine.swift */; };
+		C53808C52A193715AF2B9E9E /* MacOAuthPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2750DB7EB17C9139FA40FCC6 /* MacOAuthPresenter.swift */; };
+		C7762EE23E20375A40BEEE13 /* TVSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A8B8ED91A3BF3BA89F72A10 /* TVSettingsView.swift */; };
+		C7E1F85B975E0D5BC658BBB1 /* FlickrKit in Frameworks */ = {isa = PBXBuildFile; productRef = 61E25575E311B3F575550D9B /* FlickrKit */; };
+		CBC164DA14E48FD7AB1308CD /* FLICKRUploadTidyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19899FF3D5330006D5D1C6AD /* FLICKRUploadTidyApp.swift */; };
+		CBFE2D14355332D496BDA07B /* FLICKRApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 562A65D0437EE569A383A220 /* FLICKRApp.swift */; };
+		DD8CFA5A144A3252748B173C /* FlickrKit in Frameworks */ = {isa = PBXBuildFile; productRef = 480DB130522BC452AA782906 /* FlickrKit */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0407F226B870CCE8190AA023 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		19899FF3D5330006D5D1C6AD /* FLICKRUploadTidyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FLICKRUploadTidyApp.swift; sourceTree = "<group>"; };
+		1B88921EF7C614FBDEDA9EDF /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		2750DB7EB17C9139FA40FCC6 /* MacOAuthPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacOAuthPresenter.swift; sourceTree = "<group>"; };
+		278E6857362C136C2669D36C /* FLICKRDuplicatesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FLICKRDuplicatesApp.swift; sourceTree = "<group>"; };
+		35F6D34615F458090DA59721 /* QRCodeImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QRCodeImage.swift; sourceTree = "<group>"; };
+		4A8B8ED91A3BF3BA89F72A10 /* TVSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TVSettingsView.swift; sourceTree = "<group>"; };
+		544FD0AB2D0C59288B86A58E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		562A65D0437EE569A383A220 /* FLICKRApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FLICKRApp.swift; sourceTree = "<group>"; };
+		56F46C76EB2BE75CDE05DD88 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		6154AF112C0AA45B8263A357 /* TVRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TVRootView.swift; sourceTree = "<group>"; };
+		6158D73599ECCACC174401C4 /* FLICKRApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FLICKRApp.swift; sourceTree = "<group>"; };
+		71F33B65D40730161CF9ABA3 /* Shared.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Shared.xcconfig; sourceTree = "<group>"; };
+		729ED1F32338713BB9C44170 /* MacOAuthPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacOAuthPresenter.swift; sourceTree = "<group>"; };
+		73471ABBA6656C3636DAB9C3 /* FlickrKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = FlickrKit; path = Packages/FlickrKit; sourceTree = SOURCE_ROOT; };
+		74B1FA68C98EAD3DA03D7918 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		74F002E00A0EA2CD3B7A8BEB /* TVAlbumManagerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TVAlbumManagerView.swift; sourceTree = "<group>"; };
+		758620C277704571F90128F0 /* TVAuthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TVAuthView.swift; sourceTree = "<group>"; };
+		852E5F1FE80B2F51ACD7F4A0 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		88F9FC0067199FDE9549EA12 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		8C2DEBD56BA75AF30E4F250B /* DuplicatesEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DuplicatesEngine.swift; sourceTree = "<group>"; };
+		9613149B5EC04FBDFE77E4A8 /* MacOAuthPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacOAuthPresenter.swift; sourceTree = "<group>"; };
+		9A24F95475922F029210E01D /* UploadTidyEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UploadTidyEngine.swift; sourceTree = "<group>"; };
+		9B7349E1E89EA6D38A45C1CB /* TVSlideshowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TVSlideshowView.swift; sourceTree = "<group>"; };
+		9F2504E8E61048F7D3BAB110 /* FLICKR-tvOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "FLICKR-tvOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A39D9F9887152F089F59CA9D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		AB2855D6BC419AAF9F87DEBE /* TVRemotePad.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TVRemotePad.swift; sourceTree = "<group>"; };
+		B2E65FF181686B92F13CD0A1 /* TVGameControllerMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TVGameControllerMonitor.swift; sourceTree = "<group>"; };
+		CA835B514BE3EAD6A41B6F7C /* FLICKR-Duplicates.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "FLICKR-Duplicates.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		CBBA00E05E9E996FACADA6E1 /* GameController.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = GameController.framework; path = System/Library/Frameworks/GameController.framework; sourceTree = SDKROOT; };
+		D37328A7BEDDEA8A33470BB3 /* FLICKR-macOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "FLICKR-macOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D9B99C21D5B6F0A8FB4C88F6 /* WindowChrome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowChrome.swift; sourceTree = "<group>"; };
+		DD3B2DB74A2A8CB02C899A6F /* FLICKR-Duplicates.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "FLICKR-Duplicates.entitlements"; sourceTree = "<group>"; };
+		E0129B26A72092FD4180DAD7 /* SlideshowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlideshowView.swift; sourceTree = "<group>"; };
+		E46A6AE8FD7767FF97AEE3AF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		EC1A4FCAC3C35633E9B1813E /* FLICKR-Upload-Tidy.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "FLICKR-Upload-Tidy.entitlements"; sourceTree = "<group>"; };
+		EF6806F5F660A72FD4545610 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F20D1FE9B83573400E6AB25B /* FLICKR-Upload-Tidy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "FLICKR-Upload-Tidy.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F5A3F29F147C702BE03C60EF /* WindowFrontmost.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowFrontmost.swift; sourceTree = "<group>"; };
+		FF69CEAB23F880B75DF9394A /* FLICKR.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FLICKR.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		139455940CE326C3A41ED802 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				89D45DFEFC2C1C9EEBB42083 /* FlickrKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		61E82104F96CAA340220F39B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C7E1F85B975E0D5BC658BBB1 /* FlickrKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		641689CD03FA16CE8E3B338E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DD8CFA5A144A3252748B173C /* FlickrKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C618544FDFE8FE3AD7DA7F07 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				28F7B301E3806A842F2B8397 /* FlickrKit in Frameworks */,
+				23756734BE4EEAC87F2F3234 /* GameController.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		379F8C7E4FAEBAACE25FD494 /* FLICKR-macOS */ = {
+			isa = PBXGroup;
+			children = (
+				9AFD52036C370371FAF0D357 /* Resources */,
+				544FD0AB2D0C59288B86A58E /* ContentView.swift */,
+				FF69CEAB23F880B75DF9394A /* FLICKR.entitlements */,
+				562A65D0437EE569A383A220 /* FLICKRApp.swift */,
+				88F9FC0067199FDE9549EA12 /* Info.plist */,
+				2750DB7EB17C9139FA40FCC6 /* MacOAuthPresenter.swift */,
+				852E5F1FE80B2F51ACD7F4A0 /* SettingsView.swift */,
+				E0129B26A72092FD4180DAD7 /* SlideshowView.swift */,
+				D9B99C21D5B6F0A8FB4C88F6 /* WindowChrome.swift */,
+				F5A3F29F147C702BE03C60EF /* WindowFrontmost.swift */,
+			);
+			path = "FLICKR-macOS";
+			sourceTree = "<group>";
+		};
+		3FB0CD066B7AB31413CCC13D /* FLICKR-tvOS */ = {
+			isa = PBXGroup;
+			children = (
+				B4D4A76A2DE7A01B86AC009B /* Resources */,
+				6158D73599ECCACC174401C4 /* FLICKRApp.swift */,
+				A39D9F9887152F089F59CA9D /* Info.plist */,
+				35F6D34615F458090DA59721 /* QRCodeImage.swift */,
+				74F002E00A0EA2CD3B7A8BEB /* TVAlbumManagerView.swift */,
+				758620C277704571F90128F0 /* TVAuthView.swift */,
+				B2E65FF181686B92F13CD0A1 /* TVGameControllerMonitor.swift */,
+				AB2855D6BC419AAF9F87DEBE /* TVRemotePad.swift */,
+				6154AF112C0AA45B8263A357 /* TVRootView.swift */,
+				4A8B8ED91A3BF3BA89F72A10 /* TVSettingsView.swift */,
+				9B7349E1E89EA6D38A45C1CB /* TVSlideshowView.swift */,
+			);
+			path = "FLICKR-tvOS";
+			sourceTree = "<group>";
+		};
+		7384A79B67A1732CB99A2448 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CA835B514BE3EAD6A41B6F7C /* FLICKR-Duplicates.app */,
+				D37328A7BEDDEA8A33470BB3 /* FLICKR-macOS.app */,
+				9F2504E8E61048F7D3BAB110 /* FLICKR-tvOS.app */,
+				F20D1FE9B83573400E6AB25B /* FLICKR-Upload-Tidy.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9AFD52036C370371FAF0D357 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				74B1FA68C98EAD3DA03D7918 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		9BF5B25E65F4DB0C021B61DF /* FLICKR-Upload-Tidy */ = {
+			isa = PBXGroup;
+			children = (
+				1B88921EF7C614FBDEDA9EDF /* ContentView.swift */,
+				EC1A4FCAC3C35633E9B1813E /* FLICKR-Upload-Tidy.entitlements */,
+				19899FF3D5330006D5D1C6AD /* FLICKRUploadTidyApp.swift */,
+				0407F226B870CCE8190AA023 /* Info.plist */,
+				9613149B5EC04FBDFE77E4A8 /* MacOAuthPresenter.swift */,
+				9A24F95475922F029210E01D /* UploadTidyEngine.swift */,
+			);
+			path = "FLICKR-Upload-Tidy";
+			sourceTree = "<group>";
+		};
+		9E050C0B30FF0DE50836537A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				CBBA00E05E9E996FACADA6E1 /* GameController.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		B4D4A76A2DE7A01B86AC009B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E46A6AE8FD7767FF97AEE3AF /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		B8CF8D311013DD454C0BE5DF /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				71F33B65D40730161CF9ABA3 /* Shared.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		C291AC7A726E13AB3093F4BC /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				73471ABBA6656C3636DAB9C3 /* FlickrKit */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		DB04DF7137889D1009675D24 /* Apps */ = {
+			isa = PBXGroup;
+			children = (
+				F9879BC0F42715390CA46EFA /* FLICKR-Duplicates */,
+				379F8C7E4FAEBAACE25FD494 /* FLICKR-macOS */,
+				3FB0CD066B7AB31413CCC13D /* FLICKR-tvOS */,
+				9BF5B25E65F4DB0C021B61DF /* FLICKR-Upload-Tidy */,
+			);
+			path = Apps;
+			sourceTree = "<group>";
+		};
+		DF4918FF3B5CA158FA0DFE86 = {
+			isa = PBXGroup;
+			children = (
+				DB04DF7137889D1009675D24 /* Apps */,
+				B8CF8D311013DD454C0BE5DF /* Config */,
+				C291AC7A726E13AB3093F4BC /* Packages */,
+				9E050C0B30FF0DE50836537A /* Frameworks */,
+				7384A79B67A1732CB99A2448 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F9879BC0F42715390CA46EFA /* FLICKR-Duplicates */ = {
+			isa = PBXGroup;
+			children = (
+				EF6806F5F660A72FD4545610 /* ContentView.swift */,
+				8C2DEBD56BA75AF30E4F250B /* DuplicatesEngine.swift */,
+				DD3B2DB74A2A8CB02C899A6F /* FLICKR-Duplicates.entitlements */,
+				278E6857362C136C2669D36C /* FLICKRDuplicatesApp.swift */,
+				56F46C76EB2BE75CDE05DD88 /* Info.plist */,
+				729ED1F32338713BB9C44170 /* MacOAuthPresenter.swift */,
+			);
+			path = "FLICKR-Duplicates";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		28E2B55F13383530433F2858 /* FLICKR-tvOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F02458FAD4C7623EE8B65DFF /* Build configuration list for PBXNativeTarget "FLICKR-tvOS" */;
+			buildPhases = (
+				261392FBF382FDA923512446 /* Sources */,
+				AAB7BF72121812A8D23F63C1 /* Resources */,
+				C618544FDFE8FE3AD7DA7F07 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "FLICKR-tvOS";
+			packageProductDependencies = (
+				8E63F13C2005194FEF965B92 /* FlickrKit */,
+			);
+			productName = "FLICKR-tvOS";
+			productReference = 9F2504E8E61048F7D3BAB110 /* FLICKR-tvOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7A0B8C719791837DC10B1D48 /* FLICKR-macOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0E8997F9C442843D272F965E /* Build configuration list for PBXNativeTarget "FLICKR-macOS" */;
+			buildPhases = (
+				656D94961FE6A8C7FBD0C1E8 /* Sources */,
+				D6B895F5CBB7A8149260162C /* Resources */,
+				61E82104F96CAA340220F39B /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "FLICKR-macOS";
+			packageProductDependencies = (
+				61E25575E311B3F575550D9B /* FlickrKit */,
+			);
+			productName = "FLICKR-macOS";
+			productReference = D37328A7BEDDEA8A33470BB3 /* FLICKR-macOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C30176FF59F50B21A91B4BC5 /* FLICKR-Duplicates */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3CBF21335201289715AD757D /* Build configuration list for PBXNativeTarget "FLICKR-Duplicates" */;
+			buildPhases = (
+				0BECC1C4CCFA4929ADF19219 /* Sources */,
+				139455940CE326C3A41ED802 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "FLICKR-Duplicates";
+			packageProductDependencies = (
+				04944E75718F2CDE30513748 /* FlickrKit */,
+			);
+			productName = "FLICKR-Duplicates";
+			productReference = CA835B514BE3EAD6A41B6F7C /* FLICKR-Duplicates.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DEE60FD28E27DFB1CE01EF8F /* FLICKR-Upload-Tidy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 52E7E48272EA95109495D007 /* Build configuration list for PBXNativeTarget "FLICKR-Upload-Tidy" */;
+			buildPhases = (
+				B760DE6146714429C052E679 /* Sources */,
+				641689CD03FA16CE8E3B338E /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "FLICKR-Upload-Tidy";
+			packageProductDependencies = (
+				480DB130522BC452AA782906 /* FlickrKit */,
+			);
+			productName = "FLICKR-Upload-Tidy";
+			productReference = F20D1FE9B83573400E6AB25B /* FLICKR-Upload-Tidy.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AAA4DB0A20AADD7E66B149FA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					28E2B55F13383530433F2858 = {
+						DevelopmentTeam = B3D8W8SNEQ;
+						ProvisioningStyle = Automatic;
+					};
+					7A0B8C719791837DC10B1D48 = {
+						DevelopmentTeam = B3D8W8SNEQ;
+						ProvisioningStyle = Automatic;
+					};
+					C30176FF59F50B21A91B4BC5 = {
+						DevelopmentTeam = B3D8W8SNEQ;
+						ProvisioningStyle = Automatic;
+					};
+					DEE60FD28E27DFB1CE01EF8F = {
+						DevelopmentTeam = B3D8W8SNEQ;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 4F98A5572BBB1E4CF21FDD8D /* Build configuration list for PBXProject "FLICKR" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = DF4918FF3B5CA158FA0DFE86;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				264FF36547C96E4BCD28448E /* XCLocalSwiftPackageReference "Packages/FlickrKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7384A79B67A1732CB99A2448 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7A0B8C719791837DC10B1D48 /* FLICKR-macOS */,
+				28E2B55F13383530433F2858 /* FLICKR-tvOS */,
+				DEE60FD28E27DFB1CE01EF8F /* FLICKR-Upload-Tidy */,
+				C30176FF59F50B21A91B4BC5 /* FLICKR-Duplicates */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AAB7BF72121812A8D23F63C1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4DFED0FF1112BAFBF9FF435F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D6B895F5CBB7A8149260162C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				80195B51387682AD50E80EB8 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0BECC1C4CCFA4929ADF19219 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				329C04BEDEC476D3416A5BBB /* ContentView.swift in Sources */,
+				B598F7BA3C3BA0748F75255A /* DuplicatesEngine.swift in Sources */,
+				841C801B564EBFC39E580DF6 /* FLICKRDuplicatesApp.swift in Sources */,
+				6D1985EB6DE79A4FFE689C64 /* MacOAuthPresenter.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		261392FBF382FDA923512446 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				253446DFDEBE294FE47BDF01 /* FLICKRApp.swift in Sources */,
+				32272E5B8C824CC001D78864 /* QRCodeImage.swift in Sources */,
+				7E0897C409F891655921A7A9 /* TVAlbumManagerView.swift in Sources */,
+				1E825E31FFEFE7EF2B81E714 /* TVAuthView.swift in Sources */,
+				56A87E8DF008D7613144F184 /* TVGameControllerMonitor.swift in Sources */,
+				ABD2F891CF4C7454962EED66 /* TVRemotePad.swift in Sources */,
+				B0B8A6F8758052F52C9132BE /* TVRootView.swift in Sources */,
+				C7762EE23E20375A40BEEE13 /* TVSettingsView.swift in Sources */,
+				53CAFF4E6A986F49CE04AAC7 /* TVSlideshowView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		656D94961FE6A8C7FBD0C1E8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6F489690AE47223768383327 /* ContentView.swift in Sources */,
+				CBFE2D14355332D496BDA07B /* FLICKRApp.swift in Sources */,
+				C53808C52A193715AF2B9E9E /* MacOAuthPresenter.swift in Sources */,
+				1216D206812430A4CF79218A /* SettingsView.swift in Sources */,
+				76561BFD5B8CC9D34E1D960C /* SlideshowView.swift in Sources */,
+				637239FF5E21BDF1F4715611 /* WindowChrome.swift in Sources */,
+				A2348005B4A4159B3FF57746 /* WindowFrontmost.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B760DE6146714429C052E679 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				47AC7E739574F0FB259CC422 /* ContentView.swift in Sources */,
+				CBC164DA14E48FD7AB1308CD /* FLICKRUploadTidyApp.swift in Sources */,
+				7BEB165C150DEC44C198B30F /* MacOAuthPresenter.swift in Sources */,
+				C1152208B4CFEFD1C10B05D1 /* UploadTidyEngine.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		10F87275D4E5111C2AE7407C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 71F33B65D40730161CF9ABA3 /* Shared.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon";
+				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Apps/FLICKR-tvOS/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = FLICKR;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jcmbsoft.flickr.tvos;
+				PRODUCT_NAME = FLICKR;
+				SDKROOT = appletvos;
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 17.0;
+			};
+			name = Release;
+		};
+		1FC218D196E1409AFCC286E9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 71F33B65D40730161CF9ABA3 /* Shared.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "Apps/FLICKR-Upload-Tidy/FLICKR-Upload-Tidy.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Apps/FLICKR-Upload-Tidy/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "FLICKR Upload Tidy";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.photography";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © JCMBSoft";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jcmbsoft.flickr.uploadtidy;
+				PRODUCT_NAME = "FLICKR-Upload-Tidy";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		2EAD9403185976754434CBE8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 71F33B65D40730161CF9ABA3 /* Shared.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "Apps/FLICKR-macOS/FLICKR.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Apps/FLICKR-macOS/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = FLICKR;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.photography";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © JCMBSoft";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jcmbsoft.flickr.macos;
+				PRODUCT_NAME = FLICKR;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		70DC0FC7B75D0A9B4470AB8B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 71F33B65D40730161CF9ABA3 /* Shared.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "Apps/FLICKR-Upload-Tidy/FLICKR-Upload-Tidy.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Apps/FLICKR-Upload-Tidy/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "FLICKR Upload Tidy";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.photography";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © JCMBSoft";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jcmbsoft.flickr.uploadtidy;
+				PRODUCT_NAME = "FLICKR-Upload-Tidy";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		91C883BC8F13512647E1ABE2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 71F33B65D40730161CF9ABA3 /* Shared.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "Apps/FLICKR-macOS/FLICKR.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Apps/FLICKR-macOS/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = FLICKR;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.photography";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © JCMBSoft";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jcmbsoft.flickr.macos;
+				PRODUCT_NAME = FLICKR;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		C59A6AC1EFAE139A6BBF143A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				FLICKR_API_KEY = "$(FLICKR_API_KEY)";
+				FLICKR_API_SECRET = "$(FLICKR_API_SECRET)";
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.105;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TVOS_DEPLOYMENT_TARGET = 17.0;
+			};
+			name = Release;
+		};
+		DC57C4A98448C59C50499EB1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 71F33B65D40730161CF9ABA3 /* Shared.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon";
+				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Apps/FLICKR-tvOS/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = FLICKR;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jcmbsoft.flickr.tvos;
+				PRODUCT_NAME = FLICKR;
+				SDKROOT = appletvos;
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 17.0;
+			};
+			name = Debug;
+		};
+		DE2075B18DB33C65826414F1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 71F33B65D40730161CF9ABA3 /* Shared.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "Apps/FLICKR-Duplicates/FLICKR-Duplicates.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Apps/FLICKR-Duplicates/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "FLICKR Duplicates";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.photography";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © JCMBSoft";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jcmbsoft.flickr.duplicates;
+				PRODUCT_NAME = "FLICKR-Duplicates";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		E877F784CFD0D392413657C6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 71F33B65D40730161CF9ABA3 /* Shared.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "Apps/FLICKR-Duplicates/FLICKR-Duplicates.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Apps/FLICKR-Duplicates/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "FLICKR Duplicates";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.photography";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © JCMBSoft";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jcmbsoft.flickr.duplicates;
+				PRODUCT_NAME = "FLICKR-Duplicates";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		F996922EE24BE2F9783D396B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				FLICKR_API_KEY = "$(FLICKR_API_KEY)";
+				FLICKR_API_SECRET = "$(FLICKR_API_SECRET)";
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.105;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TVOS_DEPLOYMENT_TARGET = 17.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0E8997F9C442843D272F965E /* Build configuration list for PBXNativeTarget "FLICKR-macOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				91C883BC8F13512647E1ABE2 /* Debug */,
+				2EAD9403185976754434CBE8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3CBF21335201289715AD757D /* Build configuration list for PBXNativeTarget "FLICKR-Duplicates" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E877F784CFD0D392413657C6 /* Debug */,
+				DE2075B18DB33C65826414F1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4F98A5572BBB1E4CF21FDD8D /* Build configuration list for PBXProject "FLICKR" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F996922EE24BE2F9783D396B /* Debug */,
+				C59A6AC1EFAE139A6BBF143A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		52E7E48272EA95109495D007 /* Build configuration list for PBXNativeTarget "FLICKR-Upload-Tidy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				70DC0FC7B75D0A9B4470AB8B /* Debug */,
+				1FC218D196E1409AFCC286E9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F02458FAD4C7623EE8B65DFF /* Build configuration list for PBXNativeTarget "FLICKR-tvOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC57C4A98448C59C50499EB1 /* Debug */,
+				10F87275D4E5111C2AE7407C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		264FF36547C96E4BCD28448E /* XCLocalSwiftPackageReference "Packages/FlickrKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/FlickrKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		04944E75718F2CDE30513748 /* FlickrKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FlickrKit;
+		};
+		480DB130522BC452AA782906 /* FlickrKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FlickrKit;
+		};
+		61E25575E311B3F575550D9B /* FlickrKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FlickrKit;
+		};
+		8E63F13C2005194FEF965B92 /* FlickrKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FlickrKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = AAA4DB0A20AADD7E66B149FA /* Project object */;
+}
