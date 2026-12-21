@@ -1,6 +1,6 @@
 # FLICKR
 
-Screensaver-style slideshow for **macOS** and **Apple TV** that displays your Flickr photostream or a chosen album.
+Screensaver-style slideshow for **macOS** and **Apple TV**, plus macOS utilities for album tidy and duplicate cleanup.
 
 ## Features (v1)
 
@@ -15,12 +15,16 @@ Screensaver-style slideshow for **macOS** and **Apple TV** that displays your Fl
 
 ## Setup
 
-1. Create a Flickr app at [App Garden](https://www.flickr.com/services/apps/create/) with callback `flickr-slideshow://oauth/callback` (macOS) and/or out-of-band for tvOS.
+1. Create a Flickr app at [App Garden](https://www.flickr.com/services/apps/create/). Register these OAuth callbacks as needed:
+   - `flickr-slideshow://oauth/callback` — **FLICKR-macOS**
+   - `flickr-upload-tidy://oauth/callback` — **FLICKR-Upload-Tidy**
+   - `flickr-duplicates://oauth/callback` — **FLICKR-Duplicates**
+   - Out-of-band (PIN) — **FLICKR-tvOS**
 2. Copy credentials:
 
 ```bash
 cp Config/Secrets.xcconfig.example Config/Secrets.xcconfig
-# edit FLICKR_API_KEY and FLICKR_API_SECRET
+# edit FLICKR_API_KEY, FLICKR_API_SECRET, and DEVELOPMENT_TEAM
 ```
 
 3. Generate the Xcode project and open it:
@@ -30,7 +34,10 @@ xcodegen generate
 open FLICKR.xcodeproj
 ```
 
-4. Select **FLICKR-macOS** or **FLICKR-tvOS** and run.
+4. Select a scheme and run:
+   - **FLICKR-macOS** / **FLICKR-tvOS** — slideshow
+   - **FLICKR-Upload-Tidy** — clear “Flicker Upload” when a photo is already in another album
+   - **FLICKR-Duplicates** — find and remove same-shot duplicates
 
 ## Version
 
@@ -42,9 +49,11 @@ Automatic development signing is enabled. **`DEVELOPMENT_TEAM` must live in `Con
 
 ## Logging
 
-- **File:** `~/Library/Application Support/FLICKR/Logs/flickr.log`
+- **Slideshow (macOS):** `~/Library/Application Support/FLICKR/Logs/flickr.log`
+- **Upload-Tidy:** `~/Library/Application Support/FLICKR-Upload-Tidy/Logs/flickr.log`
+- **Duplicates:** `~/Library/Application Support/FLICKR-Duplicates/Logs/flickr.log`
 - **Console.app:** filter subsystem `com.jcmbsoft.flickr`
-- macOS Settings → Diagnostics also shows the path / Reveal in Finder
+- macOS Settings → Diagnostics also shows the path / Reveal in Finder (slideshow)
 
 ## Layout
 
@@ -55,6 +64,12 @@ Automatic development signing is enabled. **`DEVELOPMENT_TEAM` must live in `Con
 - `Apps/FLICKR-Duplicates` — finds same-shot duplicates and soft- or hard-removes extras
 - `Web/` — Phase 2 (not implemented)
 
+## FLICKR Upload Tidy
+
+macOS utility that walks the **Flicker Upload** album. For each photo that also belongs to another album, it removes membership from Flicker Upload (the photo stays filed elsewhere).
+
+Sign in with **write** access, then run Tidy. Scheme: **FLICKR-Upload-Tidy**.
+
 ## FLICKR Duplicates
 
 macOS utility that scans your photostream for same-shot duplicates:
@@ -64,10 +79,4 @@ macOS utility that scans your photostream for same-shot duplicates:
 3. Keeps the newest upload by default; you can flip keep/remove per photo
 4. Removes marked extras as **soft** (file into `To_Delete` + private) or **hard** (`flickr.photos.delete`)
 
-```bash
-xcodegen generate
-open FLICKR.xcodeproj
-# Scheme: FLICKR-Duplicates
-```
-
-Sign in with write access for soft remove, or delete permission for hard delete.
+Scheme: **FLICKR-Duplicates**. Sign in with write access for soft remove, or delete permission for hard delete.
