@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>com.jcmbsoft.flickr.duplicates.oauth</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>flickr-duplicates</string>
+			</array>
+		</dict>
+	</array>
+	<key>FlickrAPIKey</key>
+	<string>$(FLICKR_API_KEY)</string>
+	<key>FlickrAPISecret</key>
+	<string>$(FLICKR_API_SECRET)</string>
+	<key>FlickrKeychainAccessGroup</key>
+	<string>$(FLICKR_KEYCHAIN_ACCESS_GROUP)</string>
+	<key>FlickrKeychainPrivateAccessGroup</key>
+	<string>$(FLICKR_KEYCHAIN_PRIVATE_ACCESS_GROUP)</string>
+</dict>
+</plist>

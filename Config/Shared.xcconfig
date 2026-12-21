@@ -1,0 +1,15 @@
+#include "Secrets.xcconfig"
+
+PRODUCT_BUNDLE_IDENTIFIER_PREFIX = com.jcmbsoft.flickr
+MARKETING_VERSION = 0.1.105
+CURRENT_PROJECT_VERSION = 1
+SWIFT_VERSION = 5.0
+MACOSX_DEPLOYMENT_TARGET = 14.0
+TVOS_DEPLOYMENT_TARGET = 17.0
+CODE_SIGN_STYLE = Automatic
+// Shared OAuth token for FLICKR Mac apps (sandbox keychain access group).
+FLICKR_KEYCHAIN_ACCESS_GROUP = $(AppIdentifierPrefix)com.jcmbsoft.flickr
+FLICKR_KEYCHAIN_PRIVATE_ACCESS_GROUP = $(AppIdentifierPrefix)$(PRODUCT_BUNDLE_IDENTIFIER)
+// DEVELOPMENT_TEAM is set in Secrets.xcconfig so it survives xcodegen
+
+
